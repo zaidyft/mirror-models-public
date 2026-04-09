@@ -1,0 +1,1 @@
+This repository mirrors model files for on-device OCR.\n
